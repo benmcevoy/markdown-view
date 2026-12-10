@@ -54,6 +54,7 @@ namespace wikd
             var search = new SearchService(context.BasePath, new http.Client(ipAddress, 53280));
             var markdownPipeline = new MarkdownPipelineBuilder()
                             .UseAdvancedExtensions()
+                            .UseAlertBlocks()
                             .UseYamlFrontMatter()
                             .UseColorCode()
                             .DisableHtml()

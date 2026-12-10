@@ -44,7 +44,7 @@ namespace wikd.Rendering
         private static string Breadcrumb(Route route, string title, bool first)
         {
             title = first
-                ? $" / {route.Name}"
+                ? $" » {route.Name}"
                 : $" / <a href='{route.Uri}'>{route.Name}</a>{title}";
 
             if (route.Parent != null) title = Breadcrumb(route.Parent, title, false);

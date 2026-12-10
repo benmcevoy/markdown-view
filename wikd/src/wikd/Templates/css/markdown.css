@@ -49,7 +49,7 @@
 
 .markdown-body a {
   background-color: transparent;
-  color: #4493f8;
+  color: #5bc;
   text-decoration: none;
 }
 
@@ -278,12 +278,15 @@
   font-weight: 600;
   padding-bottom: .3em;
   font-size: 1.5em;
-  border-bottom: 1px solid #3d444db3;
+  border-inline-start: 3px solid #6ab0de;
+  padding-inline-start: 12px;
 }
 
 .markdown-body h3 {
   font-weight: 600;
   font-size: 1.25em;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid #727d90;
 }
 
 .markdown-body h4 {
@@ -308,10 +311,11 @@
 }
 
 .markdown-body blockquote {
-  margin: 0;
-  padding: 0 1em;
-  color: #9198a1;
-  border-left: .25em solid #3d444d;
+ background: #2f343b;
+  border-left: 4px solid #5a6a7d;
+  color: #c3ccd6;
+  margin: 1rem 0;
+  padding: .6rem 1rem;
 }
 
 .markdown-body ul,
@@ -1029,10 +1033,9 @@
 }
 
 .markdown-body .markdown-alert {
-  padding: 0.5rem 1rem;
-  margin-bottom: 1rem;
-  color: inherit;
-  border-left: .25em solid #3d444d;
+padding: 12px;
+  line-height: 24px;
+  margin-bottom: 24px;
 }
 
 .markdown-body .markdown-alert>:first-child {
@@ -1048,6 +1051,8 @@
   font-weight: 500;
   align-items: center;
   line-height: 1;
+  padding: 6px 12px;
+  margin: -12px -12px 12px;
 }
 
 .markdown-body .markdown-alert .markdown-alert-title svg{
@@ -1055,48 +1060,58 @@
 }
 
 .markdown-body .markdown-alert.markdown-alert-note {
-  border-left-color: #1f6feb;
-  fill: #1f6feb;
+  background-color: #303d4f;
+  color: #bfeeff;
+  fill: #bfeeff;
 }
 
 .markdown-body .markdown-alert.markdown-alert-note .markdown-alert-title {
-  color: #4493f8;
+  background-color: #305070;
+  color: #bfefff;
 }
 
 .markdown-body .markdown-alert.markdown-alert-important {
-  border-left-color: #8957e5;
-  fill: #8957e5;
+  background-color: #444033;
+  color: #ffeeaf;
+  fill: #ffeeaf;
 }
 
 .markdown-body .markdown-alert.markdown-alert-important .markdown-alert-title {
-  color: #ab7df8;
+  background-color: #665022;
+  color: #ffeeaf;
 }
 
 .markdown-body .markdown-alert.markdown-alert-warning {
-  border-left-color: #9e6a03;
-  fill: #9e6a03;
+  background-color: #433;
+  color: #fcc;
+  fill: #fcc;
 }
 
 .markdown-body .markdown-alert.markdown-alert-warning .markdown-alert-title {
-  color: #d29922;
+  background-color: #633;
+  color: #fcc;
 }
 
 .markdown-body .markdown-alert.markdown-alert-tip {
-  border-left-color: #238636;
-  fill: #238636;
+  background-color: #28382d;
+  color: #dfd;
+  fill: #dfd;
 }
 
 .markdown-body .markdown-alert.markdown-alert-tip .markdown-alert-title {
-  color: #3fb950;
+  background-color: #336648;
+  color: #dfd;
 }
 
 .markdown-body .markdown-alert.markdown-alert-caution {
-  border-left-color: #da3633;
-  fill: #da3633;
+  background-color: #3a2d52;
+  color: #d4b8ff;
+  fill: #d4b8ff;
 }
 
 .markdown-body .markdown-alert.markdown-alert-caution .markdown-alert-title {
-  color: #f85149;
+  background-color: #5e3f8f;
+  color: #d4b8ff;
 }
 
 .markdown-body>*:first-child>.heading-element:first-child {
