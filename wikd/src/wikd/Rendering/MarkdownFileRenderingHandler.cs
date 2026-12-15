@@ -39,7 +39,11 @@ namespace wikd.Rendering
                 var ext = Path.GetExtension(imagePath);
                 var bytes = File.ReadAllBytes(imagePath);
                 var inline = Convert.ToBase64String(bytes);
-                var url = $"data:image/{ext[1..]};base64, {inline}";
+
+                // TODO: cf Svg and image file renderer as well 
+                // a map of mimetype and file extensions may be approps
+                var mime = ext.Equals(".svg", StringComparison.OrdinalIgnoreCase) ? "svg+xml" : ext[1..];
+                var url = $"data:image/{mime};base64,{inline}";
 
                 image.Url = url;
             }

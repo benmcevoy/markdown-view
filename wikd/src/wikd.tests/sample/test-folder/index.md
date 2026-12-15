@@ -10,3 +10,8 @@ This is some test.
 
 ![an image](./snail.png)
 
+
+![a svg](./snail.svg)
+
+
+

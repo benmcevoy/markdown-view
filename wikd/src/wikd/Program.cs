@@ -65,6 +65,7 @@ namespace wikd
                 new MarkdownFileRenderingHandler(markdownPipeline),
                 new CodeFileRenderingHandler(),
                 new ImageFileRenderingHandler(),
+                new SvgFileRenderingHandler(),
                 new PdfFileRenderingHandler(),
                 new FolderRenderingHandler(),
                 new SearchRenderingHandler(search, markdownPipeline, context.BasePath),
